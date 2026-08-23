@@ -1,6 +1,6 @@
 # First PR Practice
 
-A small practice repository for learning the GitHub pull reqeust workflow: branch, commit, push, and open a PR.
+A small practice repository for learning the GitHub pull request workflow: branch, commit, push, and open a PR.
 
 ## What this is
 
